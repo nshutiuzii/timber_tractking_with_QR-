@@ -1,0 +1,39 @@
+@page{size:A4;margin:0}
+@media print{
+  body *{visibility:hidden!important}
+  #printRoot,#printRoot *{visibility:visible!important}
+  #printRoot{position:absolute;left:0;top:0;width:100%}
+  .sales-invoice{min-height:297mm;display:flex;flex-direction:column;color:#1c3027;background:#fff;font:10pt Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .invoice-header{display:flex;align-items:center;justify-content:space-between;gap:12mm;padding:12mm 13mm;background:#176b4a;color:#fff}
+  .invoice-brand{display:flex;align-items:center;gap:5mm;min-width:0}
+  .invoice-brand-icon{width:15mm;height:15mm;display:grid;place-items:center;flex:none;border:1px solid #ffffff70;border-radius:4mm;font-size:19pt}
+  .invoice-brand h1{margin:0;font-size:19pt;line-height:1.2;overflow-wrap:anywhere}
+  .invoice-brand p{margin:2mm 0 0;color:#d4eadc;font-size:9pt;letter-spacing:.5pt}
+  .invoice-title{text-align:right;flex:none}
+  .invoice-title span,.invoice-label{display:block;color:#6f8177;font-size:7pt;font-weight:bold;letter-spacing:1.2pt}
+  .invoice-title span{color:#d4eadc}
+  .invoice-title strong{display:block;margin-top:1mm;font-size:19pt;letter-spacing:1pt}
+  .invoice-details{display:flex;justify-content:space-between;gap:12mm;padding:12mm 13mm 9mm}
+  .invoice-customer h2{margin:3mm 0;font-size:13pt}
+  .invoice-customer p{margin:1.5mm 0;color:#607168;font-size:9pt}
+  .invoice-meta{display:grid;gap:4mm;min-width:55mm}
+  .invoice-meta strong{display:block;margin-top:1mm;font-size:9pt}
+  .invoice-table{width:calc(100% - 26mm);margin:0 13mm;border-collapse:collapse;white-space:normal}
+  .invoice-table th{padding:3mm 2mm;border:0;border-bottom:1px solid #176b4a;background:#edf5f0;color:#176b4a;font-size:6.5pt;letter-spacing:.4pt}
+  .invoice-table td{padding:3mm 2mm;border-bottom:1px solid #e4ece7;color:#36483e;font-size:8pt}
+  .invoice-table td strong{color:#176b4a}
+  .invoice-table tfoot td{border-top:1.5px solid #176b4a;border-bottom:0;background:#edf5f0;color:#176b4a;font-size:8pt;font-weight:bold}
+  .invoice-number{text-align:right}
+  .invoice-summary{display:flex;align-items:flex-end;justify-content:flex-start;gap:8mm;margin:9mm 13mm 0}
+  .invoice-payment strong{display:inline-block;margin-top:2mm;padding:2mm 4mm;border-radius:5mm;background:#e7f4eb;color:#176b4a;font-size:9pt}
+  .invoice-footer{display:flex;flex-direction:column;gap:2mm;margin-top:auto;padding:8mm 13mm;background:#176b4a;color:#fff}
+  .invoice-footer strong{font-size:11pt}
+  .invoice-footer span{color:#d4eadc;font-size:8pt}
+  .qr-print-page{width:190mm;height:277mm;margin:10mm;display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(5,1fr);gap:4mm;page-break-after:always;break-after:page}
+  .qr-print-label{border:1px dashed #aeb9b1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4mm;font-family:Arial,sans-serif;overflow:hidden}
+  .qr-print-label img{width:29mm;height:29mm;object-fit:contain}
+  .qr-print-label .company{font-size:8pt;font-weight:bold;letter-spacing:1px;margin-bottom:2mm}
+  .qr-print-label .timber-id{font-size:11pt;font-weight:bold;margin-top:2mm}
+  .qr-print-label .meta{font-size:7pt;color:#444;margin-top:1mm}
+  .no-print{display:none!important}
+}

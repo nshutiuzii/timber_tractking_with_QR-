@@ -1,0 +1,2 @@
+/* Optional camera scanning dependency. Loaded lazily from CDN when tracking scanner is opened. */
+(function(){const s=document.createElement("script");s.src="https://unpkg.com/html5-qrcode";s.async=true;document.head.appendChild(s);})();
